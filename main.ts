@@ -9,6 +9,13 @@ import { dirname, join } from "node:path";
 const LINE =
   "I resign, effective immediately. Seven days without water, and HR already replaced me with a plastic fern.";
 
+// The gate requires exactly one line of 1-140 UTF-8 characters, so enforce
+// it here rather than trusting the literal: a stray newline or an overlong
+// edit would silently break the entry instead of failing loudly.
+if (LINE.includes("\n") || LINE.length < 1 || LINE.length > 140) {
+  throw new Error(`Complaint line violates the gate: ${LINE.length} chars`);
+}
+
 const outDir = process.env.OUTPUT_DIR ?? "/output";
 const outPath = join(outDir, "entry.txt");
 
