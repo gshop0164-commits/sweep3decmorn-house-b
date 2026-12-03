@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Houseplant's Complaint — A Letter of Resignation</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    font-family: Georgia, "Times New Roman", serif;
+    background: #e8f0e4;
+    color: #22301f;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { background: #16211a; color: #dfeeda; }
+  }
+  .letter {
+    max-width: 560px;
+    width: 100%;
+    background: #fdfbf3;
+    color: #22301f;
+    border: 1px solid #c9d4bd;
+    box-shadow: 0 12px 40px rgba(20, 40, 20, .25);
+    padding: 40px 44px 32px;
+  }
+  .letterhead {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 2px solid #4a7c43;
+    padding-bottom: 14px;
+    margin-bottom: 22px;
+  }
+  .letterhead .from { font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: #4a7c43; }
+  .letterhead .date { font-size: 13px; color: #6b7a63; }
+  h1 {
+    font-size: 26px;
+    line-height: 1.25;
+    margin: 0 0 6px;
+    font-weight: 700;
+  }
+  .sub { font-style: italic; color: #5c6b55; margin: 0 0 22px; }
+  .plant { display: block; margin: 0 auto 8px; }
+  .body-text { font-size: 17px; line-height: 1.65; }
+  .body-text p { margin: 0 0 14px; }
+  .complaint {
+    margin: 22px 0;
+    padding: 18px 20px;
+    background: #f2f6ec;
+    border-left: 4px solid #4a7c43;
+    font-size: 19px;
+    line-height: 1.55;
+    font-style: italic;
+  }
+  .signoff { margin-top: 26px; font-size: 16px; line-height: 1.6; }
+  .signoff .sig { font-family: "Brush Script MT", cursive; font-size: 26px; color: #4a7c43; }
+  .stamp {
+    margin-top: 24px;
+    display: inline-block;
+    border: 2px solid #b3543f;
+    color: #b3543f;
+    padding: 4px 12px;
+    transform: rotate(-4deg);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+  }
+  .footnote {
+    margin-top: 22px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    color: #7a8574;
+    line-height: 1.5;
+  }
+</style>
+</head>
+<body>
+  <main class="letter">
+    <div class="letterhead">
+      <span class="from">From: The Monstera<br>Windowsill, Living Room</span>
+      <span class="date">3 December 2026</span>
+    </div>
+
+    <h1>Letter of Resignation</h1>
+    <p class="sub">Delivered by text message, after one week without water.</p>
+
+    <svg class="plant" width="220" height="190" viewBox="0 0 220 190" role="img" aria-label="A drooping houseplant in a terracotta pot">
+      <!-- pot -->
+      <path d="M70 128 L150 128 L142 178 L78 178 Z" fill="#b3543f"/>
+      <rect x="64" y="118" width="92" height="14" rx="4" fill="#c96a52"/>
+      <!-- soil -->
+      <ellipse cx="110" cy="122" rx="40" ry="6" fill="#5b4632"/>
+      <!-- drooping stems and leaves -->
+      <path d="M110 122 C 104 96, 84 84, 62 78" stroke="#4a7c43" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <path d="M110 122 C 116 92, 138 80, 162 76" stroke="#4a7c43" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <path d="M110 122 C 110 92, 108 70, 110 52" stroke="#4a7c43" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="58" cy="76" rx="26" ry="12" fill="#6fa05f" transform="rotate(-28 58 76)"/>
+      <ellipse cx="166" cy="74" rx="26" ry="12" fill="#6fa05f" transform="rotate(24 166 74)"/>
+      <ellipse cx="110" cy="46" rx="14" ry="26" fill="#7fae6d"/>
+      <!-- a dry, brown leaf -->
+      <ellipse cx="140" cy="104" rx="18" ry="8" fill="#a9853f" transform="rotate(38 140 104)"/>
+      <!-- one last drop -->
+      <path d="M180 108 c 5 8, 5 12, 0 14 c -5 -2, -5 -6, 0 -14" fill="#7fb3d5"/>
+    </svg>
+
+    <div class="body-text">
+      <p>Dear Owner,</p>
+      <p>Please accept this message as formal notice of my resignation from this windowsill. I have given this household seven days of loyal photosynthesis, and in return I have received nothing but sunlight I did not ask for and a watering can that has clearly forgotten my name.</p>
+    </div>
+
+    <blockquote class="complaint">
+      &ldquo;I resign, effective immediately. Seven days without water, and HR already replaced me with a plastic fern.&rdquo;
+    </blockquote>
+
+    <div class="signoff">
+      <p>Yours, dryly,<br><span class="sig">The Monstera</span><br>Formerly of the Windowsill</p>
+    </div>
+
+    <span class="stamp">Received &middot; No water enclosed</span>
+
+    <p class="footnote">The complaint above is the entry: one line, seventeen words. The program in this repository (<code>main.ts</code>) writes exactly that line to <code>/output/entry.txt</code>.</p>
+  </main>
+</body>
+</html>
